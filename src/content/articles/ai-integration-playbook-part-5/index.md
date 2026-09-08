@@ -5,7 +5,7 @@ published: 2026-08-26
 category: notes
 series: ai-integration-playbook
 tags: [prompt, decomposition, components]
-draft: FalseS
+draft: False
 ---
 
 This part of the series is about configuration and knowledge management. 
