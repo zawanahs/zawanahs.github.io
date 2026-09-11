@@ -1,7 +1,7 @@
 ---
-title: "Mapping Claude into Existing Workflows"
-description: "Redesign workflows around AI while keeping human review visible and stakeholder communication credible"
-published: 2026-08-26
+title: "Configuring Claude Projects for Consistent Team Outputs"
+description: "Set up instructions, knowledge, connectors, skills, and memory—and maintain them so Claude stays reliable across team workflows"
+published: 2026-08-28
 category: notes
 series: ai-integration-playbook
 tags: [prompt, decomposition, components]
