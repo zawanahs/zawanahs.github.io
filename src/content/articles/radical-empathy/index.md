@@ -8,6 +8,7 @@ featured: false
 series: star-trek
 cover: ./cover-cut-paper.png
 coverAlt: "Layered paper handshake between a green-sleeved human hand and a striped R’ongovian hand."
+draft: True
 ---
 
 This episode from *Star Trek: Strange New Worlds* was memorable for me so I had to document it. 
